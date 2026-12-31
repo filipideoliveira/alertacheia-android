@@ -1,15 +1,20 @@
 # AlertaCheia · Android
 
 App Android do AlertaCheia, feito em Kotlin com Jetpack Compose para a Global Solution 2026.2 da FIAP.
+A mesma tela também existe em Flutter: [alertacheia-flutter](https://github.com/filipideoliveira/alertacheia-flutter).
 
-## Desenvolvedores
+**Escolhido como o melhor projeto da turma.**
 
-| Nome completo | RM |
+## Quem fez
+
+Projeto em dupla. A equipe é a CulturaC6, da turma 3SIZ.
+
+| Nome | Parte no projeto |
 | --- | --- |
-| Filipi de Oliveira | 555484 |
-| João Gabriel Silva dos Santos | 575198 |
+| Filipi de Oliveira | Apps Android e Flutter e arquitetura da solução (ArchiMate) |
+| João Gabriel Silva dos Santos | API, banco de dados e redes |
 
-Equipe CulturaC6, turma 3SIZ.
+Este repositório é só o app. Ele ainda não consome a API: usa dados de exemplo em memória.
 
 ## Tema da Global Solution
 
@@ -68,7 +73,3 @@ O repositório filtra, ordena e decide os destaques. A `HomeScreen` guarda a cat
 ## Como rodar
 
 Rodar o módulo `app` num emulador ou celular com Android 7.0 ou superior.
-
-## Vídeo pitch
-
-Link do vídeo: a definir
