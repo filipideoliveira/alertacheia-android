@@ -7,8 +7,6 @@ A mesma tela também existe em Flutter: [alertacheia-flutter](https://github.com
 
 ## Quem fez
 
-Projeto em dupla. A equipe é a CulturaC6, da turma 3SIZ.
-
 | Nome | Parte no projeto |
 | --- | --- |
 | Filipi de Oliveira | Apps Android e Flutter e arquitetura da solução (ArchiMate) |
